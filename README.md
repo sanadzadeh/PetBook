@@ -1,4 +1,4 @@
-# Pet Booking System v8
+# PetBook | Mobile customer and staff
 
 Little Urban Wolves | customer portal and owner workspace
 
@@ -12,8 +12,9 @@ python3 -m http.server 8000
 
 Open these URLs in two tabs of the same browser profile:
 
-- Customer: http://localhost:8000/index.html
-- Owner: http://localhost:8000/owner.html
+- Workspace selection: http://localhost:8000/index.html
+- Customer: http://localhost:8000/mobile.html
+- Staff: http://localhost:8000/owner.html
 
 Use the same scheme, hostname and port for both tabs. Opening the HTML files directly with `file://` is not supported reliably because browser storage and origin policies differ. A static HTTPS host can also serve the project. Keep the directory structure intact.
 
@@ -94,3 +95,8 @@ Current or Due soon vaccination status now requires a valid recorded expiry date
 ## Mobile web application (v8)
 
 Open `http://localhost:8000/mobile.html`. No installation or service worker is required. The mobile page uses the same customer JavaScript, account flow and IndexedDB database as the desktop portal. It has persistent bottom navigation, larger touch controls, safe-area spacing and a single-column booking layout. Full screen is offered only if the browser exposes the Fullscreen API; iPhone Safari may retain its browser controls. The owner portal is unchanged. Different devices still have independent browser databases.
+
+
+## Mobile workspace navigation
+
+The root page offers Customer and Staff tiles. Both destinations use the original application scripts and shared IndexedDB records. Staff has fixed bottom navigation, an expandable Operations menu, responsive booking and profile lists, and inline pet details. Both interfaces have a Switch link to the root and optional full-screen control where the browser supports it. No app installation is required. The staff login remains open for illustrative data only.
