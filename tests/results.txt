@@ -1,0 +1,39 @@
+PASS seed references and six portraits
+PASS NSW holidays including observed dates, and no bank holiday closure
+PASS custom closures and per-date capacity
+PASS unassessed and expired vaccination dogs blocked
+PASS assessment request permitted for new pet
+PASS duplicate daycare booking prevented by ID
+PASS one credit balance, idempotent return, insufficient credits
+PASS half-day credit rejected, extras rejected, Tuesday shuttle rejected
+PASS central price list, original booked rate retained
+PASS cancelled and declined reservations release capacity
+PASS multiple dogs with same name remain separate pet IDs
+PASS Sydney shuttle deadline excludes 2 pm and later
+PASS waitlist does not consume capacity, duplicate blocked, promotion checks capacity
+PASS waitlist requires eligible pet and fully booked date
+PASS booking status history records actor and transition once
+PASS waitlist approval revalidates latest capacity and eligibility without changing pending request
+PASS waitlist approval rejects missing request
+PASS current vaccination without expiry cannot be saved or booked; verified date permits booking
+PASS owner render: Overview
+PASS owner render: Pets today
+PASS owner render: Bookings
+PASS owner render: Calendar
+PASS owner render: Changes
+PASS owner render: Dogs & owners
+PASS owner render: Services & shuttle
+PASS owner render: Payments
+PASS owner render: Settings
+PASS customer render: home
+PASS customer render: account
+PASS customer render: packages
+PASS customer render: membership
+PASS customer render: assessment
+PASS customer render: behaviour
+PASS customer render: services
+PASS customer render: shuttle
+PASS customer render: booking
+PASS customer render: review
+PASS customer render: checkout
+PASS customer render: waitlist
