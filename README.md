@@ -100,3 +100,8 @@ Open `http://localhost:8000/mobile.html`. No installation or service worker is r
 ## Mobile workspace navigation
 
 The root page offers Customer and Staff tiles. Both destinations use the original application scripts and shared IndexedDB records. Staff has fixed bottom navigation, an expandable Operations menu, responsive booking and profile lists, and inline pet details. Both interfaces have a Switch link to the root and optional full-screen control where the browser supports it. No app installation is required. The staff login remains open for illustrative data only.
+
+
+## Responsive browser layout
+
+The root retains Customer and Staff selection at every viewport width. Both portals switch automatically at 1000 CSS pixels, with no redirect or device detection. Below that width they use compact app-style navigation; above it the customer uses a wide browser layout and the staff workspace restores its persistent sidebar, tables and side-by-side pet details. Resizing changes the presentation without resetting the current page or database. Customer email-only login and direct staff access remain unchanged.

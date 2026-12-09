@@ -1,3 +1,6 @@
+/* Shared customer page: compact app below 1000px, full browser workspace above. */
+.mobile-app .desktop-nav{display:none}
+@media screen and (max-width:999px){
 /* Dedicated app-style web layout. The customer application remains shared. */
 .mobile-app {margin:0; min-height:100vh; min-height:100dvh; background:#faf9f5; overflow-x:hidden; font-size:16px; padding-bottom:calc(76px + env(safe-area-inset-bottom, 0px));}
 .mobile-app .mobile-header {position:sticky; top:0; z-index:20; background:#faf9f5; padding:calc(12px + env(safe-area-inset-top,0px)) 18px 12px; gap:12px; border-bottom:1px solid var(--line); max-width:560px; margin:auto;}
@@ -48,7 +51,26 @@
 .mobile-app #luw-auth .auth-inner {padding:22px;}
 .mobile-app #mobile-fullscreen[hidden] {display:none;}
 .mobile-app #mobile-dogs-section {scroll-margin-top:100px;}
-@media(min-width:561px){.mobile-app {background:#e6ece4;}.mobile-app main,.mobile-app footer{background:#faf9f5;}.mobile-app .mobile-header,.mobile-app main,.mobile-app footer{box-shadow:0 0 32px #1937220c;}}
 @media(prefers-reduced-motion:reduce){.mobile-app *{scroll-behavior:auto!important;}}
 
 .mobile-app .switch-role{display:inline-flex;align-items:center;min-height:44px;padding:4px 5px;font-size:12px;color:var(--ink);text-decoration:underline}.mobile-app .mobile-header{flex-wrap:wrap}.mobile-app .toplinks{flex:1 1 auto;justify-content:flex-end}.mobile-app .brand{white-space:normal}
+
+}
+@media screen and (min-width:1000px){
+.mobile-app{min-height:100vh;display:flex;flex-direction:column;background:var(--bg);font-size:15px}
+.mobile-app .mobile-header{position:sticky;top:0;z-index:20;background:var(--bg);width:100%;max-width:none;padding:20px clamp(28px,5vw,90px);gap:24px}
+.mobile-app .brand{font-size:28px;white-space:nowrap}
+.mobile-app .toplinks{align-items:center;gap:18px;flex-wrap:wrap;justify-content:flex-end}
+.mobile-app .toplinks button,.mobile-app .switch-role{font-size:13px;min-height:40px;display:inline-flex;align-items:center;color:var(--ink)}
+.mobile-app .toplinks button[hidden]{display:none}
+.mobile-app .desktop-nav{display:inline-flex}
+.mobile-app main{width:100%;max-width:1280px;min-width:0;flex:1;padding:48px clamp(30px,5vw,70px) 70px}
+.mobile-app .hero-split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
+.mobile-app .hero-split h1{font-size:clamp(42px,4.4vw,65px)}
+.mobile-app .hero-photo{height:clamp(280px,29vw,390px);border-radius:12px}
+.mobile-app p{font-size:15px}.mobile-app .tile{min-height:120px}.mobile-app .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.mobile-app .booking-section .calendar{max-width:560px}.mobile-app .booking-section .day{min-height:54px}.mobile-app .day small{font-size:11px}
+.mobile-app .listentry{overflow-wrap:anywhere}.mobile-app .mobile-tabs{display:none}
+.mobile-app footer{width:100%;max-width:none;padding:20px clamp(28px,5vw,90px)}
+.mobile-app #mobile-dogs-section{scroll-margin-top:105px}
+}
