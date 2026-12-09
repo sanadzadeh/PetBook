@@ -1,22 +1,75 @@
-# PetBook | Mobile customer and staff
+# PetBook
 
-Little Urban Wolves | customer portal and owner workspace
+Premium subscription software for independent professional dog daycare centres, with a free consumer booking experience. PetBook takes inspiration from PropertyMe's operator-funded business model and HotDoc's booking experience.
+
+**[Open the live demonstration](https://sanadzadeh.github.io/PetBook/)**
+
+This repository is an interactive prototype, not a production service. Little Urban Wolves is the demonstration daycare; other providers and records in the consumer app are illustrative.
+
+## Workspaces
+
+| Workspace | Live demonstration | Purpose |
+| --- | --- | --- |
+| Launcher | [index.html](https://sanadzadeh.github.io/PetBook/) | Select one of four workspaces |
+| Customer | [customer.html](https://sanadzadeh.github.io/PetBook/customer.html) | Centre-branded bookings, dog profiles, packages and account |
+| Staff | [owner.html](https://sanadzadeh.github.io/PetBook/owner.html) | Little Urban Wolves daily operations and administration |
+| PetBook App | [app.html](https://sanadzadeh.github.io/PetBook/app.html) | Multi-centre consumer experience |
+| Business Case | [business.html](https://sanadzadeh.github.io/PetBook/business.html) | Strategy, market assumptions and interactive financial modelling |
+
+The customer and staff portals adapt at 900 CSS pixels, with compact bottom navigation on mobile and wider layouts on desktop. The launcher is responsive. The consumer app uses a mobile-first, narrow layout on all screen sizes. The legacy `mobile.html` redirects to `customer.html`. No installation is required. Full screen controls on the operational portals depend on browser support.
 
 ## Run locally
 
-Extract the ZIP. From the `Pet-Booking-System` directory, run:
+Clone or download this repository, then run from its root directory:
 
 ```sh
 python3 -m http.server 8000
 ```
 
-Open these URLs in two tabs of the same browser profile:
+Open http://localhost:8000/ and select a workspace. For customer/staff workflow testing, open both portals in separate tabs of the same browser profile using the same scheme, hostname and port. Direct `file://` access is not reliably supported for those portals. Keep the directory structure intact.
 
-- Workspace selection: http://localhost:8000/index.html
-- Customer: http://localhost:8000/customer.html
-- Staff: http://localhost:8000/owner.html
+## Consumer app
 
-Use the same scheme, hostname and port for both tabs. Opening the HTML files directly with `file://` is not supported reliably because browser storage and origin policies differ. A static HTTPS host can also serve the project. Keep the directory structure intact.
+The standalone `app.html` contains its own HTML, CSS and JavaScript. It demonstrates a single consumer account across four illustrative daycare centres: Little Urban Wolves, Harbour Paws Daycare, The Dog Yard and Fern & Fetch.
+
+- Home: swipe between saved providers, view upcoming bookings, package balances and updates.
+- Explore: search by name or suburb, filter providers, save favourites and inspect centre details.
+- Bookings: choose a dog, session and weekday date, review payment options, confirm or request an assessment, and cancel visits.
+- Messages: separate centre conversations and simulated notifications.
+- Account: edit the profile, manage dog details and vaccination expiry, inspect provider-specific credits and reset sample data.
+
+The app starts with Emma Patel and Archie as sample records. Each centre retains its own approval and package balance. Booking using a full-day package deducts a credit, and cancellation restores it in the simulation. Unapproved dogs require a centre-specific assessment.
+
+**Data boundary:** The app uses its own localStorage key (`petbook-consumer-demo-v1`), separate from the operational IndexedDB. It does not synchronise bookings, capacity, approvals, messages or payments with the customer or staff portals. Availability, distances and provider details are illustrative. No real booking, assessment, payment or message is transmitted.
+
+## Business case
+
+The proposed product is B2B vertical SaaS focused exclusively on professional dog daycare at launch. The consumer app is free and supports the operator subscription, rather than functioning as a commission-driven marketplace. The proposed commercial model includes a flat monthly facility fee and a one-time onboarding/migration fee. Optional payment-service revenue is excluded from the base projections. No commission is charged on bookings in either model.
+
+The [Business Case](https://sanadzadeh.github.io/PetBook/business.html) compares two editable 36-month operating models:
+
+| Default assumption / result | Lean founder-funded | Equity-funded growth |
+| --- | ---: | ---: |
+| Monthly subscription | A$199 | A$199 |
+| Paid founders | 2 | 3 |
+| Additional employees | 1 | 2 |
+| Gross new centres per live month | 3 | 8 |
+| Annual centre retention | 90% | 90% |
+| Initial financing | A$250,000 founder cash | A$1,500,000 seed equity |
+| 24-month peak funding need with contingency | A$219,560 | A$1,116,864 |
+| Active centres at month 36 (rounded) | 79 | 212 |
+| Subscription ARR at month 36 | A$189,775 | A$506,068 |
+| Monthly operating result at month 36 | A$613 | -A$16,295 |
+| First operating break-even | Month 35 | Not within 36 months |
+| Mature subscription break-even centres | 72 | 286 |
+
+These are illustrative model outputs at the default assumed market of 650 facilities, 60% serviceable (390 centres), not validated market statistics or forecasts. The lean plan assumes reduced founder salaries and a conditional support hire. The funded plan assumes a larger team and faster sales; these are not guaranteed by investment.
+
+The model includes editable pricing, customer acquisition, annual retention, market capacity, onboarding and migration costs, employment costs, conditional hiring, launch delay, cash requirements, capital contributions and two priced equity rounds. Price sensitivity compares A$120, A$149, A$199 and A$249. Subscription-only mature break-even includes replacement acquisition and migration costs, but excludes onboarding margin and optional payment revenue. Tax, working capital and debt are excluded. Founder salaries below market rates do not measure full economic profitability.
+
+Proposed strategy: validate operator demand and willingness to pay through interviews and pilot commitments, demonstrate reliability and retention, and scale only when unit economics support it. A strategic acquisition is a possible outcome, not an assumed exit. No actual customers, revenue, funding commitments or buyer interest are claimed. Market and competitor research in the case is supplied and requires independent verification.
+
+## Operational portals: Little Urban Wolves
 
 ## Test accounts
 
@@ -55,19 +108,7 @@ Statewide NSW public holidays for 2026 and 2027 are configured from https://www.
 
 The six generated pet portraits and existing generated welcome GIF are retained as illustrative media in `images/`. The GIF has the correct format and is no longer embedded in the HTML. The nonfunctional video player was removed. Replace generated media with authorised business photography before a real public launch.
 
-## Verification
-
-Run `node tests/rules.test.cjs` and `node tests/render.test.cjs` from the project directory. All 11 business-rule checks and 20 mocked-DOM page rendering checks passed during development. All active JavaScript files passed `node --check`. The mocked-DOM checks establish that the page templates execute; they do not establish accessibility, browser compatibility or successful storage writes.
-
-`tests/browser_test.py` contains an end-to-end Playwright test for authentication, records, credit deductions, cancellations, packages, registration, certificates, persistence and reset. Install Playwright and Chromium to run it; adapt the executable path if necessary. The development environment launched Chromium but blocked navigation with `ERR_BLOCKED_BY_ADMINISTRATOR`. The full browser test therefore could not be completed. Run it locally before relying on the system.
-
-## Limitations and next steps
-
-This is a local demonstration. IndexedDB data stays within one browser profile and origin, and is not shared across phones, computers or browsers. Clearing site data removes records. There is no server/API, live SMS/email, integrated payment provider, real login or security boundary, automated billing, or accounting integration. No claim is made that the system is error-proof or WCAG-certified. Accessibility improvements include text contrast, removing the full-page live region, labelled inputs and visible focus, but a full accessibility audit remains outstanding.
-
-`archive/` contains original customer HTML versions and the complete v3 ZIP. The active v4 pages are at the root. GitHub upload/deployment is not included.
-
-## Version 6 operational improvements
+## Operational refinements
 
 - Customer calendar shows remaining daycare places. Fully booked open dates offer a full-day waitlist, with staff confirmation from Changes. Waitlist requests do not reserve capacity; eligibility and capacity are rechecked at confirmation.
 - Quick check-in, collection and report-card controls on Pets today. Daily attendance list has a print layout.
@@ -78,9 +119,7 @@ This is a local demonstration. IndexedDB data stays within one browser profile a
 - Shuttle deadline is enforced at 2 pm Sydney time on the preceding calendar day, including daylight saving. Existing unchanged shuttle bookings can be edited after the deadline.
 - No demo banners or guided sample prompts. The customer passwordless login and open staff dashboard are unchanged.
 
-Testing: 17 business-rule tests and 21 mocked rendering checks passed; JavaScript syntax checks passed. See tests/results.txt. Full browser interaction testing was attempted but navigation was blocked by the execution environment (ERR_BLOCKED_BY_ADMINISTRATOR). Local persistence remains browser-specific; SMS, email and payment processing are simulated.
-
-## Version 7 refinements
+### Subsequent refinements
 
 - Full dates are distinguished from closed dates; waitlist requests use an ordinary in-page dog selection form.
 - Staff can confirm waitlist requests only when space exists, and approval rechecks capacity and eligibility inside the shared database transaction. No automatic promotion.
@@ -92,18 +131,43 @@ Testing: 17 business-rule tests and 21 mocked rendering checks passed; JavaScrip
 ### v7.1 vaccination fix
 Current or Due soon vaccination status now requires a valid recorded expiry date. Missing expiry is displayed explicitly; bookings and waitlist validation retain the vaccination requirement. Existing browser records are preserved.
 
-## Mobile web application (v8)
+## Repository structure
 
-Open `http://localhost:8000/customer.html`. No installation or service worker is required. The mobile page uses the same customer JavaScript, account flow and IndexedDB database as the desktop portal. It has persistent bottom navigation, larger touch controls, safe-area spacing and a single-column booking layout. Full screen is offered only if the browser exposes the Fullscreen API; iPhone Safari may retain its browser controls. The owner portal also adapts to viewport width. Different devices still have independent browser databases.
+| Path | Purpose |
+| --- | --- |
+| `index.html` | Four-workspace launcher |
+| `customer.html`, `owner.html` | Responsive operational portals |
+| `mobile.html` | Legacy redirect |
+| `app.html` | Standalone consumer prototype |
+| `business.html` | Commercial strategy and financial dashboard |
+| `assets/css/` | Launcher, operational and business case styles |
+| `assets/js/` | Operational scripts, shared IndexedDB layer and business case calculations |
+| `data/` | Illustrative settings, seed records and email-only demo session flow |
+| `images/`, `assets/paw.svg` | Demonstration media and favicon |
+| `tests/` | Operational rules, mocked rendering and browser tests |
+| `archive/` | Original HTML versions and previous ZIP |
 
+## Verification
 
-## Mobile workspace navigation
+From the repository root:
 
-The root page offers Customer and Staff tiles. Both destinations use the original application scripts and shared IndexedDB records. Staff has fixed bottom navigation, an expandable Operations menu, responsive booking and profile lists, and inline pet details. Both interfaces have a Switch link to the root and optional full-screen control where the browser supports it. No app installation is required. The staff login remains open for illustrative data only.
+```sh
+node tests/rules.test.cjs
+node tests/render.test.cjs
+node --check assets/js/business.js
+```
 
+Historical operational verification reported 17 business-rule tests and 21 mocked rendering checks passing (see `tests/results.txt`). These checks were not rerun for this README update.
 
-## Responsive browser layout
+The consumer app was checked for JavaScript syntax, mocked rendering of all five screens, booking creation, package credit deduction and restoration, assessment gating and message read state. The financial model was checked against independent monthly calculations for both operating scenarios, including market capacity, zero-cost/zero-customer and equity dilution cases. These were development checks using a simulated DOM, not full browser or integration tests.
 
-The root retains Customer and Staff selection at every viewport width. Both portals switch automatically at 900 CSS pixels, with no redirect or device detection. Below that width they use compact app-style navigation; above it the customer uses a wide browser layout and the staff workspace restores its persistent sidebar, tables and side-by-side pet details. Resizing changes the presentation without resetting the current page or database. Customer email-only login and direct staff access remain unchanged.
+`tests/browser_test.py` contains an operational end-to-end Playwright test. Install Playwright and Chromium and adapt the executable path if required. Earlier full browser testing was blocked by the environment (ERR_BLOCKED_BY_ADMINISTRATOR). Full browser interaction, accessibility, device compatibility and multi-portal integration testing remain outstanding.
 
-The three application entry pages are index.html, customer.html and owner.html. The old mobile.html address redirects to customer.html for existing bookmarks.
+## Production requirements and limitations
+
+GitHub Pages provides public static hosting. The business case is public and has no passcode. The operational customer email-only session and open staff access are not real authentication. Do not enter real customer, animal or payment information.
+
+Operational records remain in one browser profile and origin; consumer app records are stored separately. Clearing browser data removes local records. There is no shared backend, live SMS/email, payment integration, automated billing, accounting integration or verified security boundary.
+
+Production would require secure multi-tenant storage, real authentication and permissions, transactional capacity across devices, privacy controls, audit records, tested migration, backups, monitoring, payment integration and dependable support. The prototype has no verified production reliability or accessibility certification.
+
