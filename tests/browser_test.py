@@ -14,7 +14,7 @@ try:
    p=ctx.new_page();p.on('pageerror',lambda e:errors.append(str(e)));p.on('dialog',lambda d:d.accept('Approved' if d.type=='prompt' else None));p.goto(url+path);p.evaluate('LUWDB.ready');p.wait_for_function('window.LUWDB && LUWDB.read()?.schema===4');return p
   def login(p,email,owner=False):
    if not owner:p.locator('#auth-login').click()
-   p.locator('#auth-email').fill(email);p.get_by_role('button',name='Continue',exact=True).click();p.locator('#auth-code').fill('123456');p.get_by_role('button',name='Verify and log in').click();assert 'Incorrect code' in p.locator('.auth-error').inner_text();p.locator('#auth-code').fill('000000');p.get_by_role('button',name='Verify and log in').click();p.wait_for_function('!!LUWAuth.email()');p.wait_for_timeout(150)
+   p.locator('#auth-email').fill('invalid');p.get_by_role('button',name='Continue',exact=True).click();assert 'valid email' in p.locator('.auth-error').inner_text();p.locator('#auth-email').fill(email);p.get_by_role('button',name='Continue',exact=True).click();p.wait_for_function('!!LUWAuth.email()');p.wait_for_timeout(150)
   def snap(p):return p.evaluate('LUWDB.read()')
   def wait(p,expr):p.wait_for_function(expr,timeout=5000)
   def check(name):print('PASS',name,flush=True)

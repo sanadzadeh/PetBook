@@ -20,15 +20,15 @@ Use the same scheme, hostname and port for both tabs. Opening the HTML files dir
 
 ## Test accounts
 
-| Role | Email | Verification code |
-| --- | --- | --- |
-| Owner / staff | Direct access | Not required |
-| Customer (Archie, 4 package credits) | emma.patel@example.com | 000000 |
-| Customer (Milo) | sarah.chen@example.com | 000000 |
-| Customer (Scout, assessment pending) | anna.nguyen@example.com | 000000 |
-| New customer | Any unused, syntactically valid email | 000000 |
+| Role | Email |
+| --- | --- |
+| Owner / staff | Direct access |
+| Customer (Archie, 4 package credits) | emma.patel@example.com |
+| Customer (Milo) | sarah.chen@example.com |
+| Customer (Scout, assessment pending) | anna.nguyen@example.com |
+| New customer | Any unused, syntactically valid email |
 
-Customer login displays the masked phone ending in 123. There is no real SMS delivery or identity verification. The owner workspace opens directly without authentication. The sample staff identity is used internally only. Customer separation is a frontend safeguard, not server-enforced security. Anyone with access to this browser can inspect or modify local records. Do not use real customer information.
+Customer login requires only a valid email address. There is no SMS delivery or identity verification. The owner workspace opens directly without authentication. The sample staff identity is used internally only. Customer separation is a frontend safeguard, not server-enforced security. Anyone with access to this browser can inspect or modify local records. Do not use real customer information.
 
 ## Architecture
 
