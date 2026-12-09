@@ -1,14 +1,14 @@
 /* Shared customer page: compact app below 1000px, full browser workspace above. */
-.mobile-app .desktop-nav{display:none}
-@media screen and (max-width:999px){
+.mobile-app .toplinks .desktop-nav{display:none}
+@media screen and (width < 900px){
 /* Dedicated app-style web layout. The customer application remains shared. */
 .mobile-app {margin:0; min-height:100vh; min-height:100dvh; background:#faf9f5; overflow-x:hidden; font-size:16px; padding-bottom:calc(76px + env(safe-area-inset-bottom, 0px));}
-.mobile-app .mobile-header {position:sticky; top:0; z-index:20; background:#faf9f5; padding:calc(12px + env(safe-area-inset-top,0px)) 18px 12px; gap:12px; border-bottom:1px solid var(--line); max-width:560px; margin:auto;}
+.mobile-app .mobile-header {position:sticky; top:0; z-index:20; background:#faf9f5; padding:calc(12px + env(safe-area-inset-top,0px)) 18px 12px; gap:12px; border-bottom:1px solid var(--line); max-width:100%; margin:auto;}
 .mobile-app .brand {font-size:20px; text-align:left; white-space:nowrap;}
 .mobile-app .toplinks {gap:8px; flex-wrap:wrap; justify-content:flex-end;}
 .mobile-app .toplinks button {font-size:12px; min-height:44px; padding:5px 8px;}
-.mobile-app main {width:100%; max-width:560px; margin:auto; padding:24px 18px 30px; min-height:calc(100dvh - 150px);}
-.mobile-app footer {max-width:560px; margin:auto; padding:12px 18px 20px; font-size:12px; color:var(--muted);}
+.mobile-app main {width:100%; max-width:100%; margin:auto; padding:24px 18px 30px; min-height:calc(100dvh - 150px);}
+.mobile-app footer {max-width:100%; margin:auto; padding:12px 18px 20px; font-size:12px; color:var(--muted);}
 .mobile-app .hero-split {display:flex; flex-direction:column-reverse; align-items:stretch; gap:15px; padding:0;}
 .mobile-app .hero-photo {height:clamp(160px,24vh,225px); border-radius:18px; object-fit:cover;}
 .mobile-app .hero-split .hero {padding:0;}
@@ -43,7 +43,7 @@
 .mobile-app .footerrow .btn {flex:1 1 120px;}
 .mobile-app .tabs {overflow-x:auto; gap:12px;}
 .mobile-app .tabs button {min-height:44px; white-space:nowrap;}
-.mobile-app .mobile-tabs {position:fixed; bottom:0; left:50%; transform:translateX(-50%); z-index:30; width:100%; max-width:560px; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px)); background:#fff; border-top:1px solid #d5dfd3; box-shadow:0 -5px 22px #203b2910;}
+.mobile-app .mobile-tabs {position:fixed; bottom:0; left:50%; transform:translateX(-50%); z-index:30; width:100%; max-width:100%; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px)); background:#fff; border-top:1px solid #d5dfd3; box-shadow:0 -5px 22px #203b2910;}
 .mobile-tabs button {border:0; background:transparent; color:#526b5b; min-height:48px; font:600 13px system-ui,sans-serif; border-radius:11px; padding:7px 2px;}
 .mobile-tabs button[aria-current=page] {background:#254634; color:#fff;}
 .mobile-app button:focus-visible {outline:2px solid #578667; outline-offset:2px;}
@@ -56,21 +56,24 @@
 .mobile-app .switch-role{display:inline-flex;align-items:center;min-height:44px;padding:4px 5px;font-size:12px;color:var(--ink);text-decoration:underline}.mobile-app .mobile-header{flex-wrap:wrap}.mobile-app .toplinks{flex:1 1 auto;justify-content:flex-end}.mobile-app .brand{white-space:normal}
 
 }
-@media screen and (min-width:1000px){
+@media screen and (width >= 900px){
 .mobile-app{min-height:100vh;display:flex;flex-direction:column;background:var(--bg);font-size:15px}
 .mobile-app .mobile-header{position:sticky;top:0;z-index:20;background:var(--bg);width:100%;max-width:none;padding:20px clamp(28px,5vw,90px);gap:24px}
 .mobile-app .brand{font-size:28px;white-space:nowrap}
 .mobile-app .toplinks{align-items:center;gap:18px;flex-wrap:wrap;justify-content:flex-end}
 .mobile-app .toplinks button,.mobile-app .switch-role{font-size:13px;min-height:40px;display:inline-flex;align-items:center;color:var(--ink)}
 .mobile-app .toplinks button[hidden]{display:none}
-.mobile-app .desktop-nav{display:inline-flex}
+.mobile-app .toplinks .desktop-nav{display:inline-flex}
 .mobile-app main{width:100%;max-width:1280px;min-width:0;flex:1;padding:48px clamp(30px,5vw,70px) 70px}
 .mobile-app .hero-split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
 .mobile-app .hero-split h1{font-size:clamp(42px,4.4vw,65px)}
 .mobile-app .hero-photo{height:clamp(280px,29vw,390px);border-radius:12px}
 .mobile-app p{font-size:15px}.mobile-app .tile{min-height:120px}.mobile-app .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-.mobile-app .booking-section .calendar{max-width:560px}.mobile-app .booking-section .day{min-height:54px}.mobile-app .day small{font-size:11px}
+.mobile-app .booking-section .calendar{max-width:100%}.mobile-app .booking-section .day{min-height:54px}.mobile-app .day small{font-size:11px}
 .mobile-app .listentry{overflow-wrap:anywhere}.mobile-app .mobile-tabs{display:none}
 .mobile-app footer{width:100%;max-width:none;padding:20px clamp(28px,5vw,90px)}
 .mobile-app #mobile-dogs-section{scroll-margin-top:105px}
 }
+
+.mobile-app .toplinks button[hidden]{display:none!important}
+@media screen and (width >= 900px){.mobile-app .toplinks button[aria-current=page]{border-bottom:2px solid var(--ink)}.mobile-app .toplinks{gap:12px}.mobile-app .mobile-header{flex-wrap:wrap}.mobile-app .brand{white-space:normal}}

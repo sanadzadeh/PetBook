@@ -13,7 +13,7 @@ python3 -m http.server 8000
 Open these URLs in two tabs of the same browser profile:
 
 - Workspace selection: http://localhost:8000/index.html
-- Customer: http://localhost:8000/mobile.html
+- Customer: http://localhost:8000/customer.html
 - Staff: http://localhost:8000/owner.html
 
 Use the same scheme, hostname and port for both tabs. Opening the HTML files directly with `file://` is not supported reliably because browser storage and origin policies differ. A static HTTPS host can also serve the project. Keep the directory structure intact.
@@ -94,7 +94,7 @@ Current or Due soon vaccination status now requires a valid recorded expiry date
 
 ## Mobile web application (v8)
 
-Open `http://localhost:8000/mobile.html`. No installation or service worker is required. The mobile page uses the same customer JavaScript, account flow and IndexedDB database as the desktop portal. It has persistent bottom navigation, larger touch controls, safe-area spacing and a single-column booking layout. Full screen is offered only if the browser exposes the Fullscreen API; iPhone Safari may retain its browser controls. The owner portal is unchanged. Different devices still have independent browser databases.
+Open `http://localhost:8000/customer.html`. No installation or service worker is required. The mobile page uses the same customer JavaScript, account flow and IndexedDB database as the desktop portal. It has persistent bottom navigation, larger touch controls, safe-area spacing and a single-column booking layout. Full screen is offered only if the browser exposes the Fullscreen API; iPhone Safari may retain its browser controls. The owner portal also adapts to viewport width. Different devices still have independent browser databases.
 
 
 ## Mobile workspace navigation
@@ -104,4 +104,6 @@ The root page offers Customer and Staff tiles. Both destinations use the origina
 
 ## Responsive browser layout
 
-The root retains Customer and Staff selection at every viewport width. Both portals switch automatically at 1000 CSS pixels, with no redirect or device detection. Below that width they use compact app-style navigation; above it the customer uses a wide browser layout and the staff workspace restores its persistent sidebar, tables and side-by-side pet details. Resizing changes the presentation without resetting the current page or database. Customer email-only login and direct staff access remain unchanged.
+The root retains Customer and Staff selection at every viewport width. Both portals switch automatically at 900 CSS pixels, with no redirect or device detection. Below that width they use compact app-style navigation; above it the customer uses a wide browser layout and the staff workspace restores its persistent sidebar, tables and side-by-side pet details. Resizing changes the presentation without resetting the current page or database. Customer email-only login and direct staff access remain unchanged.
+
+The three application entry pages are index.html, customer.html and owner.html. The old mobile.html address redirects to customer.html for existing bookmarks.
