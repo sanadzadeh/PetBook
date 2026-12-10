@@ -10,10 +10,11 @@ This repository is an interactive prototype, not a production service. Little Ur
 
 | Workspace | Live demonstration | Purpose |
 | --- | --- | --- |
-| Launcher | [index.html](https://sanadzadeh.github.io/PetBook/) | Select one of three workspaces |
+| Launcher | [index.html](https://sanadzadeh.github.io/PetBook/) | Select one of four workspaces |
 | Customer | [customer.html](https://sanadzadeh.github.io/PetBook/customer.html) | Centre-branded bookings, dog profiles, packages and account |
 | Staff | [owner.html](https://sanadzadeh.github.io/PetBook/owner.html) | Little Urban Wolves daily operations and administration |
 | PetBook App | [app.html](https://sanadzadeh.github.io/PetBook/app.html) | Multi-centre consumer experience |
+| Business Case | [business.html](https://sanadzadeh.github.io/PetBook/business.html) | Strategy, competition and commercial validation |
 
 The customer and staff portals adapt at 900 CSS pixels, with compact bottom navigation on mobile and wider layouts on desktop. The launcher is responsive. The consumer app uses a mobile-first, narrow layout on all screen sizes. The legacy `mobile.html` redirects to `customer.html`. No installation is required. Full screen controls on the operational portals depend on browser support.
 
@@ -40,6 +41,49 @@ The standalone `app.html` contains its own HTML, CSS and JavaScript. It demonstr
 The app starts with Emma Patel and Archie as sample records. Each centre retains its own approval and package balance. Booking using a full-day package deducts a credit, and cancellation restores it in the simulation. Unapproved dogs require a centre-specific assessment.
 
 **Data boundary:** The app uses its own localStorage key (`petbook-consumer-demo-v1`), separate from the operational IndexedDB. It does not synchronise bookings, capacity, approvals, messages or payments with the customer or staff portals. Availability, distances and provider details are illustrative. No real booking, assessment, payment or message is transmitted.
+
+## Business case
+
+PetBook's paying customers are independent pet care businesses; pet owners are end users. Providers retain their own branding, pricing, customer relationships and responsibility for service delivery. The free app supports the operator subscription rather than functioning as a commission-driven marketplace.
+
+The initial product is booking and operational software for professional daycare. Existing provider websites would connect through booking links or embedded widgets, with the app and website feeding the same provider records in production. Website maintenance is not required; configurable branded landing pages are a possible option for providers without a website. Payments would use existing gateways such as Stripe or PayPal, subject to integration and provider terms. PetBook does not intend to hold customer funds or operate escrow.
+
+Strategic references: PropertyMe for subscription-funded operational infrastructure, HotDoc for provider-linked consumer booking, Airtasker for discovery without adopting its transaction model, and IGA for the longer-term ambition of independent businesses sharing infrastructure and a recognisable digital brand. These are analogies, not affiliations.
+
+The proposed commercial model includes a flat monthly facility fee and a one-time onboarding/migration fee. No booking commission is assumed. Optional payment income, website services, marketing, content, data licensing and adjacent services are outside the initial product scope.
+
+### Competitive landscape (December 2026)
+
+Direct competitors already overlap with PetBook's proposed model. [Fur IQ](https://www.furiq.io/for-business) advertises operations, a free consumer app, marketplace and content tools; its [published pricing](https://www.furiq.io/pricing) combines subscription tiers with transaction fees. [Petboost](https://petboost.com.au/business/features/mobile-app-experience/pet-owner-app/) offers Australian multi-service operations and mobile web customer accounts. [Whisko](https://www.whisko.com.au/) combines regional pet service discovery with a [grooming merchant platform](https://business.whisko.com.au/). [BamChi](https://bamchi.com/for-businesses) offers booking links and consumer discovery with a marketplace payment model. [Gingr](https://gingr.pet/pet-parent-mobile-app), [PetExec](https://www.petexec.net/features/mobile-app) and [MoeGo](https://help.moego.pet/en/articles/14075819-pet-parent-portal-overview) also provide customer booking interfaces and operational software.
+
+The consumer app is not a differentiator. Fur IQ and BamChi offer native apps with public discovery; [Petboost](https://petboost.com.au/for-pet-owners/) offers mobile web booking and public discovery; Whisko offers web discovery. Gingr and PetExec provide facility-oriented native apps, and [MoeGo](https://help.moego.pet/en/articles/15360094-share-moego-pet-parent-app-with-your-clients-alpha) provides an invitation-based app for enabled businesses. Public discovery is not established for the latter three; Pet Manager's consumer interface remains unverified. PetBook itself is a responsive web prototype with illustrative providers, not a live network.
+
+PetBook has no demonstrated competitive advantage. Potential differentiators are transparent subscription pricing without a PetBook percentage booking fee, reliability, low-friction migration and usability. A recognised network and licensed research datasets remain conditional longer-term opportunities, not existing competitive barriers. None is yet demonstrated as a durable advantage. The Business Case includes a sourced competitor comparison and validation gates for hands-on benchmarking, total cost, operator interviews and paid pilots. Vendor-advertised features and pricing do not establish adoption, profitability or comparative quality; earlier supplied price estimates remain unverified.
+
+### Expansion roadmap
+
+1. Launch reliable daycare booking and operations, including provider website integration.
+2. Validate and add service-specific modules for grooming, boarding, training and other pet care businesses.
+3. Develop a recognisable Powered by PetBook digital experience across independent providers, with optional standardised website support.
+4. Consider managed content, specialised pet care datasets and research licensing only if capital and buyer demand justify separate investment. Explicit permissions, licensing rights and standalone profitability would be required.
+
+PetBook is not initially a digital agency or a franchise. The shared brand ambition concerns the digital experience; any care-quality accreditation would require separate standards and oversight. None of the future phases is represented as delivered functionality.
+
+### PetBook Data & Research (conditional strategic opportunity)
+
+The longer-term network could support voluntary, purpose-specific collection of pet care demonstrations using camera-equipped glasses or other approved equipment. Participating providers could receive discounted or free software under a separate agreement. Ordinary subscriptions do not require recording, and workers must be free to decline or withdraw without penalty.
+
+Potential uses include research into animal behaviour and welfare, pet product studies, AI and robotics datasets, and approved educational or promotional content. PetBook would license rights-cleared data or content to third parties rather than assume it must train robots itself. Research licensing and public media require distinct permissions; operational records are not automatically available for resale.
+
+Collection economics would need to account for foregone subscription revenue, equipment, storage, processing and compliance costs. Validate buyer demand, usable yield, licensing rights, consent, workplace surveillance and privacy requirements, animal welfare, security and unit economics in a separately funded pilot with specialist advice.
+
+No collection programme, dataset, buyer or research partnership currently exists.
+
+### Funding approach
+
+Lean founder-funded validation is the preferred starting point; equity-funded growth is an alternative subject to paid demand and viable unit economics. No financial projections, funding amounts or valuations are presented. Research and content activities require separate funding and validation.
+
+Proposed strategy: validate operator demand and willingness to pay through interviews and pilot commitments, demonstrate reliability and retention, and scale only when unit economics support it. A strategic acquisition is a possible outcome, not an assumed exit. No actual customers, revenue, funding commitments or buyer interest are claimed. Market estimates remain supplied and unverified; competitor descriptions use linked public vendor sources with historical estimates identified separately.
 
 ## Operational portals: Little Urban Wolves
 
@@ -107,12 +151,13 @@ Current or Due soon vaccination status now requires a valid recorded expiry date
 
 | Path | Purpose |
 | --- | --- |
-| `index.html` | Three-workspace launcher |
+| `index.html` | Four-workspace launcher |
 | `customer.html`, `owner.html` | Responsive operational portals |
 | `mobile.html` | Legacy redirect |
 | `app.html` | Standalone consumer prototype |
-| `assets/css/` | Launcher and operational styles |
-| `assets/js/` | Operational scripts and shared IndexedDB layer |
+| `business.html` | Commercial strategy and competitive analysis |
+| `assets/css/` | Launcher, operational and business case styles |
+| `assets/js/` | Operational scripts and shared IndexedDB layer; historical business model script retained but unused |
 | `data/` | Illustrative settings, seed records and email-only demo session flow |
 | `images/`, `assets/paw.svg` | Demonstration media and favicon |
 | `tests/` | Operational rules, mocked rendering and browser tests |
@@ -135,7 +180,7 @@ The consumer app was checked for JavaScript syntax, mocked rendering of all five
 
 ## Production requirements and limitations
 
-GitHub Pages provides public static hosting. The operational customer email-only session and open staff access are not real authentication. Do not enter real customer, animal or payment information.
+GitHub Pages provides public static hosting. The business case is public and has no passcode. The operational customer email-only session and open staff access are not real authentication. Do not enter real customer, animal or payment information.
 
 Operational records remain in one browser profile and origin; consumer app records are stored separately. Clearing browser data removes local records. There is no shared backend, live SMS/email, payment integration, automated billing, accounting integration or verified security boundary.
 
