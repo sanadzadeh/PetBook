@@ -14,7 +14,7 @@ This repository is an interactive prototype, not a production service. Little Ur
 | Customer | [customer.html](https://sanadzadeh.github.io/PetBook/customer.html) | Centre-branded bookings, dog profiles, packages and account |
 | Staff | [owner.html](https://sanadzadeh.github.io/PetBook/owner.html) | Little Urban Wolves daily operations and administration |
 | PetBook App | [app.html](https://sanadzadeh.github.io/PetBook/app.html) | Multi-centre consumer experience |
-| Business Case | [business.html](https://sanadzadeh.github.io/PetBook/business.html) | Strategy, market assumptions and interactive financial modelling |
+| Business Case | [business.html](https://sanadzadeh.github.io/PetBook/business.html) | Strategy, competition and commercial validation |
 
 The customer and staff portals adapt at 900 CSS pixels, with compact bottom navigation on mobile and wider layouts on desktop. The launcher is responsive. The consumer app uses a mobile-first, narrow layout on all screen sizes. The legacy `mobile.html` redirects to `customer.html`. No installation is required. Full screen controls on the operational portals depend on browser support.
 
@@ -50,7 +50,7 @@ The initial product is booking and operational software for professional daycare
 
 Strategic references: PropertyMe for subscription-funded operational infrastructure, HotDoc for provider-linked consumer booking, Airtasker for discovery without adopting its transaction model, and IGA for the longer-term ambition of independent businesses sharing infrastructure and a recognisable digital brand. These are analogies, not affiliations.
 
-The proposed commercial model includes a flat monthly facility fee and a one-time onboarding/migration fee. No booking commission is assumed. Optional payments income, website services, marketing, content, data licensing and adjacent-service revenues are excluded from both initial daycare financial scenarios.
+The proposed commercial model includes a flat monthly facility fee and a one-time onboarding/migration fee. No booking commission is assumed. Optional payment income, website services, marketing, content, data licensing and adjacent services are outside the initial product scope.
 
 ### Competitive landscape (December 2026)
 
@@ -58,7 +58,7 @@ Direct competitors already overlap with PetBook's proposed model. [Fur IQ](https
 
 The consumer app is not a differentiator. Fur IQ and BamChi offer native apps with public discovery; [Petboost](https://petboost.com.au/for-pet-owners/) offers mobile web booking and public discovery; Whisko offers web discovery. Gingr and PetExec provide facility-oriented native apps, and [MoeGo](https://help.moego.pet/en/articles/15360094-share-moego-pet-parent-app-with-your-clients-alpha) provides an invitation-based app for enabled businesses. Public discovery is not established for the latter three; Pet Manager's consumer interface remains unverified. PetBook itself is a responsive web prototype with illustrative providers, not a live network.
 
-PetBook has no demonstrated competitive advantage. Potential differentiators are transparent subscription pricing without a PetBook percentage booking fee, reliability, low-friction migration and usability. A recognised network and licensed research datasets remain conditional longer-term opportunities, not existing competitive barriers. None is yet demonstrated as a durable advantage. The Business Case includes a sourced competitor comparison and validation gates for hands-on benchmarking, total cost, operator interviews and paid pilots. Vendor-advertised features and pricing do not establish adoption, profitability or comparative quality; earlier supplied price estimates remain unverified. Financial assumptions have not changed.
+PetBook has no demonstrated competitive advantage. Potential differentiators are transparent subscription pricing without a PetBook percentage booking fee, reliability, low-friction migration and usability. A recognised network and licensed research datasets remain conditional longer-term opportunities, not existing competitive barriers. None is yet demonstrated as a durable advantage. The Business Case includes a sourced competitor comparison and validation gates for hands-on benchmarking, total cost, operator interviews and paid pilots. Vendor-advertised features and pricing do not establish adoption, profitability or comparative quality; earlier supplied price estimates remain unverified.
 
 ### Expansion roadmap
 
@@ -75,30 +75,13 @@ The longer-term network could support voluntary, purpose-specific collection of 
 
 Potential uses include research into animal behaviour and welfare, pet product studies, AI and robotics datasets, and approved educational or promotional content. PetBook would license rights-cleared data or content to third parties rather than assume it must train robots itself. Research licensing and public media require distinct permissions; operational records are not automatically available for resale.
 
-Illustrative scale: 200 businesses contributing one usable hour per day over 250 working days would yield 50,000 hours annually. Waiving a A$199 monthly subscription for those businesses would forgo A$477,600 annually if all would otherwise subscribe, before collection and processing costs. These assumptions are not forecasts. Validate buyer demand, usable yield, licensing rights, consent, workplace surveillance and privacy requirements, animal welfare, security and unit economics in a separately funded pilot with specialist advice.
+Collection economics would need to account for foregone subscription revenue, equipment, storage, processing and compliance costs. Validate buyer demand, usable yield, licensing rights, consent, workplace surveillance and privacy requirements, animal welfare, security and unit economics in a separately funded pilot with specialist advice.
 
-No collection programme, dataset, buyer or research partnership currently exists. Neither operating model below includes data or content income, equipment, staff or collection costs.
+No collection programme, dataset, buyer or research partnership currently exists.
 
-The [Business Case](https://sanadzadeh.github.io/PetBook/business.html) compares two editable 36-month operating models:
+### Funding approach
 
-| Default assumption / result | Lean founder-funded | Equity-funded growth |
-| --- | ---: | ---: |
-| Monthly subscription | A$199 | A$199 |
-| Paid founders | 2 | 3 |
-| Additional employees | 1 | 2 |
-| Gross new centres per live month | 3 | 8 |
-| Annual centre retention | 90% | 90% |
-| Initial financing | A$250,000 founder cash | A$1,500,000 seed equity |
-| 24-month peak funding need with contingency | A$219,560 | A$1,116,864 |
-| Active centres at month 36 (rounded) | 79 | 212 |
-| Subscription ARR at month 36 | A$189,775 | A$506,068 |
-| Monthly operating result at month 36 | A$613 | -A$16,295 |
-| First operating break-even | Month 35 | Not within 36 months |
-| Mature subscription break-even centres | 72 | 286 |
-
-These are illustrative daycare-only model outputs at the default assumed market of 650 daycare facilities, 60% serviceable (390 centres), not validated market statistics or forecasts. The lean plan assumes reduced founder salaries and a conditional support hire. The funded plan assumes a larger team and faster sales; these are not guaranteed by investment.
-
-The model includes editable pricing, customer acquisition, annual retention, market capacity, onboarding and migration costs, employment costs, conditional hiring, launch delay, cash requirements, capital contributions and two priced equity rounds. Price sensitivity compares A$120, A$149, A$199 and A$249. Subscription-only mature break-even includes replacement acquisition and migration costs, but excludes onboarding margin and optional payment revenue. Tax, working capital and debt are excluded. Founder salaries below market rates do not measure full economic profitability.
+Lean founder-funded validation is the preferred starting point; equity-funded growth is an alternative subject to paid demand and viable unit economics. No financial projections, funding amounts or valuations are presented. Research and content activities require separate funding and validation.
 
 Proposed strategy: validate operator demand and willingness to pay through interviews and pilot commitments, demonstrate reliability and retention, and scale only when unit economics support it. A strategic acquisition is a possible outcome, not an assumed exit. No actual customers, revenue, funding commitments or buyer interest are claimed. Market estimates remain supplied and unverified; competitor descriptions use linked public vendor sources with historical estimates identified separately.
 
@@ -172,9 +155,9 @@ Current or Due soon vaccination status now requires a valid recorded expiry date
 | `customer.html`, `owner.html` | Responsive operational portals |
 | `mobile.html` | Legacy redirect |
 | `app.html` | Standalone consumer prototype |
-| `business.html` | Commercial strategy and financial dashboard |
+| `business.html` | Commercial strategy and competitive analysis |
 | `assets/css/` | Launcher, operational and business case styles |
-| `assets/js/` | Operational scripts, shared IndexedDB layer and business case calculations |
+| `assets/js/` | Operational scripts and shared IndexedDB layer; historical business model script retained but unused |
 | `data/` | Illustrative settings, seed records and email-only demo session flow |
 | `images/`, `assets/paw.svg` | Demonstration media and favicon |
 | `tests/` | Operational rules, mocked rendering and browser tests |
@@ -187,12 +170,11 @@ From the repository root:
 ```sh
 node tests/rules.test.cjs
 node tests/render.test.cjs
-node --check assets/js/business.js
 ```
 
 Historical operational verification reported 17 business-rule tests and 21 mocked rendering checks passing (see `tests/results.txt`). These checks were not rerun for this README update.
 
-The consumer app was checked for JavaScript syntax, mocked rendering of all five screens, booking creation, package credit deduction and restoration, assessment gating and message read state. The financial model was checked against independent monthly calculations for both operating scenarios, including market capacity, zero-cost/zero-customer and equity dilution cases. These were development checks using a simulated DOM, not full browser or integration tests.
+The consumer app was checked for JavaScript syntax, mocked rendering of all five screens, booking creation, package credit deduction and restoration, assessment gating and message read state. These were development checks using a simulated DOM, not full browser or integration tests.
 
 `tests/browser_test.py` contains an operational end-to-end Playwright test. Install Playwright and Chromium and adapt the executable path if required. Earlier full browser testing was blocked by the environment (ERR_BLOCKED_BY_ADMINISTRATOR). Full browser interaction, accessibility, device compatibility and multi-portal integration testing remain outstanding.
 
