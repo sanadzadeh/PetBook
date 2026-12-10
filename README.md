@@ -50,16 +50,26 @@ The initial product is booking and operational software for professional daycare
 
 Strategic references: PropertyMe for subscription-funded operational infrastructure, HotDoc for provider-linked consumer booking, Airtasker for discovery without adopting its transaction model, and IGA for the longer-term ambition of independent businesses sharing infrastructure and a recognisable digital brand. These are analogies, not affiliations.
 
-The proposed commercial model includes a flat monthly facility fee and a one-time onboarding/migration fee. No booking commission is assumed. Optional payments income, website services, marketing, content and adjacent-service revenues are excluded from both initial daycare financial scenarios.
+The proposed commercial model includes a flat monthly facility fee and a one-time onboarding/migration fee. No booking commission is assumed. Optional payments income, website services, marketing, content, data licensing and adjacent-service revenues are excluded from both initial daycare financial scenarios.
 
 ### Expansion roadmap
 
 1. Launch reliable daycare booking and operations, including provider website integration.
 2. Validate and add service-specific modules for grooming, boarding, training and other pet care businesses.
 3. Develop a recognisable Powered by PetBook digital experience across independent providers, with optional standardised website support.
-4. Consider managed social media, content production and media partnerships only if capital and demand justify separate investment. Explicit licensing, customer consent and standalone profitability would be required.
+4. Consider managed content, specialised pet care datasets and research licensing only if capital and buyer demand justify separate investment. Explicit permissions, licensing rights and standalone profitability would be required.
 
 PetBook is not initially a digital agency or a franchise. The shared brand ambition concerns the digital experience; any care-quality accreditation would require separate standards and oversight. None of the future phases is represented as delivered functionality.
+
+### PetBook Data & Research (conditional strategic opportunity)
+
+The longer-term network could support voluntary, purpose-specific collection of pet care demonstrations using camera-equipped glasses or other approved equipment. Participating providers could receive discounted or free software under a separate agreement. Ordinary subscriptions do not require recording, and workers must be free to decline or withdraw without penalty.
+
+Potential uses include research into animal behaviour and welfare, pet product studies, AI and robotics datasets, and approved educational or promotional content. PetBook would license rights-cleared data or content to third parties rather than assume it must train robots itself. Research licensing and public media require distinct permissions; operational records are not automatically available for resale.
+
+Illustrative scale: 200 businesses contributing one usable hour per day over 250 working days would yield 50,000 hours annually. Waiving a A$199 monthly subscription for those businesses would forgo A$477,600 annually if all would otherwise subscribe, before collection and processing costs. These assumptions are not forecasts. Validate buyer demand, usable yield, licensing rights, consent, workplace surveillance and privacy requirements, animal welfare, security and unit economics in a separately funded pilot with specialist advice.
+
+No collection programme, dataset, buyer or research partnership currently exists. Neither operating model below includes data or content income, equipment, staff or collection costs.
 
 The [Business Case](https://sanadzadeh.github.io/PetBook/business.html) compares two editable 36-month operating models:
 
