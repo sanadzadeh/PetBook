@@ -1,6 +1,6 @@
 # PetBook
 
-Digital infrastructure for independent pet care businesses. PetBook is a B2B subscription platform: businesses pay for booking and operational software, while pet owners use a free consumer app. Daycare is the initial service vertical, with grooming, boarding and training as potential later modules.
+Digital infrastructure for independent pet care businesses. PetBook is a B2B subscription platform: businesses pay for booking and operational software, while pet owners use a free consumer app. Daycare is the initial service vertical, with grooming, boarding and training as potential later modules. The strategic ambition is an IGA-inspired network of affiliated independent pet care businesses supported by PetBook's own operational technology.
 
 **[Open the live demonstration](https://sanadzadeh.github.io/PetBook/)**
 
@@ -52,19 +52,29 @@ Strategic references: PropertyMe for subscription-funded operational infrastruct
 
 The proposed commercial model includes a flat monthly facility fee and a one-time onboarding/migration fee. No booking commission is assumed. Optional payment income, website services, marketing, content, data licensing and adjacent services are outside the initial product scope.
 
+### Brand and network strategy
+
+The software is the entry point; the affiliated independent business network is the strategic objective. PetBook would control its core software, operational architecture and data governance rather than rely on a competing pet care platform, while integrating established cloud and payment providers. Independent operators retain ownership, local identity, prices and responsibility for care. A future voluntary affiliation programme could establish shared branding and enforceable digital customer experience standards, subject to operator willingness, consumer recognition and appropriate governance.
+
+Conditional later services could include collective purchasing, insurance arrangements, shared marketing and administration, as well as content and separately licensed research datasets. These are opportunities for validation, not current offerings. No franchise, mandatory rebranding or care accreditation is assumed. Control of technology does not confer ownership of customer information.
+
 ### Competitive landscape (December 2026)
 
 Direct competitors already overlap with PetBook's proposed model. [Fur IQ](https://www.furiq.io/for-business) advertises operations, a free consumer app, marketplace and content tools; its [published pricing](https://www.furiq.io/pricing) combines subscription tiers with transaction fees. [Petboost](https://petboost.com.au/business/features/mobile-app-experience/pet-owner-app/) offers Australian multi-service operations and mobile web customer accounts. [Whisko](https://www.whisko.com.au/) combines regional pet service discovery with a [grooming merchant platform](https://business.whisko.com.au/). [BamChi](https://bamchi.com/for-businesses) offers booking links and consumer discovery with a marketplace payment model. [Gingr](https://gingr.pet/pet-parent-mobile-app), [PetExec](https://www.petexec.net/features/mobile-app) and [MoeGo](https://help.moego.pet/en/articles/14075819-pet-parent-portal-overview) also provide customer booking interfaces and operational software.
+
+Fur IQ also advertises back-office booking and calendar management, customer and pet records, staff accounts and job allocation, payments, invoicing, compliance forms, analytics, messaging and automated content. Its full technical backend, accounting/payroll, specialist daycare workflow depth and reliability remain unverified. Its commercial intelligence ambitions overlap with PetBook's data strategy. No IGA-style affiliation arrangement has been established from the reviewed material; absence of evidence is not proof of absence.
 
 The consumer app is not a differentiator. Fur IQ and BamChi offer native apps with public discovery; [Petboost](https://petboost.com.au/for-pet-owners/) offers mobile web booking and public discovery; Whisko offers web discovery. Gingr and PetExec provide facility-oriented native apps, and [MoeGo](https://help.moego.pet/en/articles/15360094-share-moego-pet-parent-app-with-your-clients-alpha) provides an invitation-based app for enabled businesses. Public discovery is not established for the latter three; Pet Manager's consumer interface remains unverified. PetBook itself is a responsive web prototype with illustrative providers, not a live network.
 
 PetBook has no demonstrated competitive advantage. Potential differentiators are transparent subscription pricing without a PetBook percentage booking fee, reliability, low-friction migration and usability. A recognised network and licensed research datasets remain conditional longer-term opportunities, not existing competitive barriers. None is yet demonstrated as a durable advantage. The Business Case includes a sourced competitor comparison and validation gates for hands-on benchmarking, total cost, operator interviews and paid pilots. Vendor-advertised features and pricing do not establish adoption, profitability or comparative quality; earlier supplied price estimates remain unverified.
 
+Competing platforms can coexist if enough operators and consumers value distinct propositions. The Hinge/Tinder/Bumble analogy illustrates coexistence, not evidence of adequate market size. PetBook must demonstrate viable local network density, repeat bookings, willingness to affiliate and incremental value rather than assume it must dominate the national market.
+
 ### Expansion roadmap
 
 1. Launch reliable daycare booking and operations, including provider website integration.
 2. Validate and add service-specific modules for grooming, boarding, training and other pet care businesses.
-3. Develop a recognisable Powered by PetBook digital experience across independent providers, with optional standardised website support.
+3. Pilot voluntary affiliation, co-branding and shared digital standards across independent providers; validate network density, customer recognition and optional shared business services.
 4. Consider managed content, specialised pet care datasets and research licensing only if capital and buyer demand justify separate investment. Explicit permissions, licensing rights and standalone profitability would be required.
 
 PetBook is not initially a digital agency or a franchise. The shared brand ambition concerns the digital experience; any care-quality accreditation would require separate standards and oversight. None of the future phases is represented as delivered functionality.
