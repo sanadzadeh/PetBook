@@ -1,6 +1,6 @@
 # PetBook
 
-Premium subscription software for independent professional dog daycare centres, with a free consumer booking experience. PetBook takes inspiration from PropertyMe's operator-funded business model and HotDoc's booking experience.
+Digital infrastructure for independent pet care businesses. PetBook is a B2B subscription platform: businesses pay for booking and operational software, while pet owners use a free consumer app. Daycare is the initial service vertical, with grooming, boarding and training as potential later modules.
 
 **[Open the live demonstration](https://sanadzadeh.github.io/PetBook/)**
 
@@ -44,7 +44,22 @@ The app starts with Emma Patel and Archie as sample records. Each centre retains
 
 ## Business case
 
-The proposed product is B2B vertical SaaS focused exclusively on professional dog daycare at launch. The consumer app is free and supports the operator subscription, rather than functioning as a commission-driven marketplace. The proposed commercial model includes a flat monthly facility fee and a one-time onboarding/migration fee. Optional payment-service revenue is excluded from the base projections. No commission is charged on bookings in either model.
+PetBook's paying customers are independent pet care businesses; pet owners are end users. Providers retain their own branding, pricing, customer relationships and responsibility for service delivery. The free app supports the operator subscription rather than functioning as a commission-driven marketplace.
+
+The initial product is booking and operational software for professional daycare. Existing provider websites would connect through booking links or embedded widgets, with the app and website feeding the same provider records in production. Website maintenance is not required; configurable branded landing pages are a possible option for providers without a website. Payments would use existing gateways such as Stripe or PayPal, subject to integration and provider terms. PetBook does not intend to hold customer funds or operate escrow.
+
+Strategic references: PropertyMe for subscription-funded operational infrastructure, HotDoc for provider-linked consumer booking, Airtasker for discovery without adopting its transaction model, and IGA for the longer-term ambition of independent businesses sharing infrastructure and a recognisable digital brand. These are analogies, not affiliations.
+
+The proposed commercial model includes a flat monthly facility fee and a one-time onboarding/migration fee. No booking commission is assumed. Optional payments income, website services, marketing, content and adjacent-service revenues are excluded from both initial daycare financial scenarios.
+
+### Expansion roadmap
+
+1. Launch reliable daycare booking and operations, including provider website integration.
+2. Validate and add service-specific modules for grooming, boarding, training and other pet care businesses.
+3. Develop a recognisable Powered by PetBook digital experience across independent providers, with optional standardised website support.
+4. Consider managed social media, content production and media partnerships only if capital and demand justify separate investment. Explicit licensing, customer consent and standalone profitability would be required.
+
+PetBook is not initially a digital agency or a franchise. The shared brand ambition concerns the digital experience; any care-quality accreditation would require separate standards and oversight. None of the future phases is represented as delivered functionality.
 
 The [Business Case](https://sanadzadeh.github.io/PetBook/business.html) compares two editable 36-month operating models:
 
@@ -63,7 +78,7 @@ The [Business Case](https://sanadzadeh.github.io/PetBook/business.html) compares
 | First operating break-even | Month 35 | Not within 36 months |
 | Mature subscription break-even centres | 72 | 286 |
 
-These are illustrative model outputs at the default assumed market of 650 facilities, 60% serviceable (390 centres), not validated market statistics or forecasts. The lean plan assumes reduced founder salaries and a conditional support hire. The funded plan assumes a larger team and faster sales; these are not guaranteed by investment.
+These are illustrative daycare-only model outputs at the default assumed market of 650 daycare facilities, 60% serviceable (390 centres), not validated market statistics or forecasts. The lean plan assumes reduced founder salaries and a conditional support hire. The funded plan assumes a larger team and faster sales; these are not guaranteed by investment.
 
 The model includes editable pricing, customer acquisition, annual retention, market capacity, onboarding and migration costs, employment costs, conditional hiring, launch delay, cash requirements, capital contributions and two priced equity rounds. Price sensitivity compares A$120, A$149, A$199 and A$249. Subscription-only mature break-even includes replacement acquisition and migration costs, but excludes onboarding margin and optional payment revenue. Tax, working capital and debt are excluded. Founder salaries below market rates do not measure full economic profitability.
 
