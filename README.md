@@ -52,6 +52,12 @@ Strategic references: PropertyMe for subscription-funded operational infrastruct
 
 The proposed commercial model includes a flat monthly facility fee and a one-time onboarding/migration fee. No booking commission is assumed. Optional payments income, website services, marketing, content, data licensing and adjacent-service revenues are excluded from both initial daycare financial scenarios.
 
+### Competitive landscape (December 2026)
+
+Direct competitors already overlap with PetBook's proposed model. [Fur IQ](https://www.furiq.io/for-business) advertises operations, a free consumer app, marketplace and content tools; its [published pricing](https://www.furiq.io/pricing) combines subscription tiers with transaction fees. [Petboost](https://petboost.com.au/business/features/mobile-app-experience/pet-owner-app/) offers Australian multi-service operations and mobile web customer accounts. [Whisko](https://www.whisko.com.au/) combines regional pet service discovery with a [grooming merchant platform](https://business.whisko.com.au/). [BamChi](https://bamchi.com/for-businesses) offers booking links and consumer discovery with a marketplace payment model. [Gingr](https://gingr.pet/pet-parent-mobile-app), [PetExec](https://www.petexec.net/features/mobile-app) and [MoeGo](https://help.moego.pet/en/articles/14075819-pet-parent-portal-overview) also provide customer booking interfaces and operational software.
+
+PetBook's potential differentiators are transparent subscription pricing without a PetBook percentage booking fee, exceptional reliability, low-friction migration and usability. None is yet demonstrated as a durable advantage. The Business Case includes a sourced competitor comparison and validation gates for hands-on benchmarking, total cost, operator interviews and paid pilots. Vendor-advertised features and pricing do not establish adoption, profitability or comparative quality; earlier supplied price estimates remain unverified. Financial assumptions have not changed.
+
 ### Expansion roadmap
 
 1. Launch reliable daycare booking and operations, including provider website integration.
@@ -92,7 +98,7 @@ These are illustrative daycare-only model outputs at the default assumed market 
 
 The model includes editable pricing, customer acquisition, annual retention, market capacity, onboarding and migration costs, employment costs, conditional hiring, launch delay, cash requirements, capital contributions and two priced equity rounds. Price sensitivity compares A$120, A$149, A$199 and A$249. Subscription-only mature break-even includes replacement acquisition and migration costs, but excludes onboarding margin and optional payment revenue. Tax, working capital and debt are excluded. Founder salaries below market rates do not measure full economic profitability.
 
-Proposed strategy: validate operator demand and willingness to pay through interviews and pilot commitments, demonstrate reliability and retention, and scale only when unit economics support it. A strategic acquisition is a possible outcome, not an assumed exit. No actual customers, revenue, funding commitments or buyer interest are claimed. Market and competitor research in the case is supplied and requires independent verification.
+Proposed strategy: validate operator demand and willingness to pay through interviews and pilot commitments, demonstrate reliability and retention, and scale only when unit economics support it. A strategic acquisition is a possible outcome, not an assumed exit. No actual customers, revenue, funding commitments or buyer interest are claimed. Market estimates remain supplied and unverified; competitor descriptions use linked public vendor sources with historical estimates identified separately.
 
 ## Operational portals: Little Urban Wolves
 
