@@ -93,6 +93,8 @@ The six generated pet portraits and existing generated welcome GIF are retained 
 
 ## Operational refinements
 
+- Untouched demonstration bookings refresh to the current operating period when reopened. Staff opens on today if booked, otherwise the next populated date (or latest recorded date if all are past). Weekend and holiday closures remain intact. Edited records are preserved and manually selected empty dates remain empty.
+
 - Customer calendar shows remaining daycare places. Fully booked open dates offer a full-day waitlist, with staff confirmation from Changes. Waitlist requests do not reserve capacity; eligibility and capacity are rechecked at confirmation.
 - Quick check-in, collection and report-card controls on Pets today. Daily attendance list has a print layout.
 - Collection alerts use the existing fixed collection times and Sydney time. Awaiting collection means within 30 minutes of scheduled collection or overdue. Medication alerts indicate unrecorded care for dogs with medication instructions, not a verified missed dose; there is no dose schedule. Vaccination alerts use a 30-day horizon.
