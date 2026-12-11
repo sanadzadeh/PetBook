@@ -1,6 +1,6 @@
 # PetBook
 
-Digital infrastructure for independent pet care businesses. PetBook is a B2B subscription platform: businesses pay for booking and operational software, while pet owners use a free consumer app. Daycare is the initial service vertical, with grooming, boarding and training as potential later modules. The strategic ambition is an IGA-inspired network of affiliated independent pet care businesses supported by PetBook's own operational technology.
+Business management software for pet care businesses, with a free customer booking app. The initial focus is dog daycare.
 
 **[Open the live demonstration](https://sanadzadeh.github.io/PetBook/)**
 
@@ -14,7 +14,7 @@ This repository is an interactive prototype, not a production service. Little Ur
 | Customer | [customer.html](https://sanadzadeh.github.io/PetBook/customer.html) | Centre-branded bookings, dog profiles, packages and account |
 | Staff | [owner.html](https://sanadzadeh.github.io/PetBook/owner.html) | Little Urban Wolves daily operations and administration |
 | PetBook App | [app.html](https://sanadzadeh.github.io/PetBook/app.html) | Multi-centre consumer experience |
-| Business Case | [business.html](https://sanadzadeh.github.io/PetBook/business.html) | Strategy, competition and commercial validation |
+| Business Case | [business.html](https://sanadzadeh.github.io/PetBook/business.html) | Product, competitors and development plan |
 
 The customer and staff portals adapt at 900 CSS pixels, with compact bottom navigation on mobile and wider layouts on desktop. The launcher is responsive. The consumer app uses a mobile-first, narrow layout on all screen sizes. The legacy `mobile.html` redirects to `customer.html`. No installation is required. Full screen controls on the operational portals depend on browser support.
 
@@ -44,56 +44,13 @@ The app starts with Emma Patel and Archie as sample records. Each centre retains
 
 ## Business case
 
-PetBook's paying customers are independent pet care businesses; pet owners are end users. Providers retain their own branding, pricing, customer relationships and responsibility for service delivery. The free app supports the operator subscription rather than functioning as a commission-driven marketplace.
+PetBook is business management software for pet care businesses, with a free customer app. It takes inspiration from Fur IQ, PropertyMe and HotDoc. The initial focus is dog daycare.
 
-The initial product is booking and operational software for professional daycare. Existing provider websites would connect through booking links or embedded widgets, with the app and website feeding the same provider records in production. Website maintenance is not required; configurable branded landing pages are a possible option for providers without a website. Payments would use existing gateways such as Stripe or PayPal, subject to integration and provider terms. PetBook does not intend to hold customer funds or operate escrow.
+Businesses would manage bookings, availability, staff access, pet and customer records, care records, payments and reporting. Customers could book and communicate through the app or a link on the provider's website. Both interfaces would use a common secure backend in production. The current prototypes do not provide that shared production backend or live payment processing.
 
-Strategic references: PropertyMe for subscription-funded operational infrastructure, HotDoc for provider-linked consumer booking, Airtasker for discovery without adopting its transaction model, and IGA for the longer-term ambition of independent businesses sharing infrastructure and a recognisable digital brand. These are analogies, not affiliations.
+The proposed model is a monthly business subscription without PetBook booking commissions; payment gateway fees may apply. Pricing and willingness to pay remain untested.
 
-The proposed commercial model includes a flat monthly facility fee and a one-time onboarding/migration fee. No booking commission is assumed. Optional payment income, website services, marketing, content, data licensing and adjacent services are outside the initial product scope.
-
-### Brand and network strategy
-
-The software is the entry point; the affiliated independent business network is the strategic objective. PetBook would control its core software, operational architecture and data governance rather than rely on a competing pet care platform, while integrating established cloud and payment providers. Independent operators retain ownership, local identity, prices and responsibility for care. A future voluntary affiliation programme could establish shared branding and enforceable digital customer experience standards, subject to operator willingness, consumer recognition and appropriate governance.
-
-Conditional later services could include collective purchasing, insurance arrangements, shared marketing and administration, as well as content and separately licensed research datasets. These are opportunities for validation, not current offerings. No franchise, mandatory rebranding or care accreditation is assumed. Control of technology does not confer ownership of customer information.
-
-### Competitive landscape (December 2026)
-
-Direct competitors already overlap with PetBook's proposed model. [Fur IQ](https://www.furiq.io/for-business) advertises operations, a free consumer app, marketplace and content tools; its [published pricing](https://www.furiq.io/pricing) combines subscription tiers with transaction fees. [Petboost](https://petboost.com.au/business/features/mobile-app-experience/pet-owner-app/) offers Australian multi-service operations and mobile web customer accounts. [Whisko](https://www.whisko.com.au/) combines regional pet service discovery with a [grooming merchant platform](https://business.whisko.com.au/). [BamChi](https://bamchi.com/for-businesses) offers booking links and consumer discovery with a marketplace payment model. [Gingr](https://gingr.pet/pet-parent-mobile-app), [PetExec](https://www.petexec.net/features/mobile-app) and [MoeGo](https://help.moego.pet/en/articles/14075819-pet-parent-portal-overview) also provide customer booking interfaces and operational software.
-
-Fur IQ also advertises back-office booking and calendar management, customer and pet records, staff accounts and job allocation, payments, invoicing, compliance forms, analytics, messaging and automated content. Its full technical backend, accounting/payroll, specialist daycare workflow depth and reliability remain unverified. Its commercial intelligence ambitions overlap with PetBook's data strategy. No IGA-style affiliation arrangement has been established from the reviewed material; absence of evidence is not proof of absence.
-
-The consumer app is not a differentiator. Fur IQ and BamChi offer native apps with public discovery; [Petboost](https://petboost.com.au/for-pet-owners/) offers mobile web booking and public discovery; Whisko offers web discovery. Gingr and PetExec provide facility-oriented native apps, and [MoeGo](https://help.moego.pet/en/articles/15360094-share-moego-pet-parent-app-with-your-clients-alpha) provides an invitation-based app for enabled businesses. Public discovery is not established for the latter three; Pet Manager's consumer interface remains unverified. PetBook itself is a responsive web prototype with illustrative providers, not a live network.
-
-PetBook has no demonstrated competitive advantage. Potential differentiators are transparent subscription pricing without a PetBook percentage booking fee, reliability, low-friction migration and usability. A recognised network and licensed research datasets remain conditional longer-term opportunities, not existing competitive barriers. None is yet demonstrated as a durable advantage. The Business Case includes a sourced competitor comparison and validation gates for hands-on benchmarking, total cost, operator interviews and paid pilots. Vendor-advertised features and pricing do not establish adoption, profitability or comparative quality; earlier supplied price estimates remain unverified.
-
-Competing platforms can coexist if enough operators and consumers value distinct propositions. The Hinge/Tinder/Bumble analogy illustrates coexistence, not evidence of adequate market size. PetBook must demonstrate viable local network density, repeat bookings, willingness to affiliate and incremental value rather than assume it must dominate the national market.
-
-### Expansion roadmap
-
-1. Launch reliable daycare booking and operations, including provider website integration.
-2. Validate and add service-specific modules for grooming, boarding, training and other pet care businesses.
-3. Pilot voluntary affiliation, co-branding and shared digital standards across independent providers; validate network density, customer recognition and optional shared business services.
-4. Consider managed content, specialised pet care datasets and research licensing only if capital and buyer demand justify separate investment. Explicit permissions, licensing rights and standalone profitability would be required.
-
-PetBook is not initially a digital agency or a franchise. The shared brand ambition concerns the digital experience; any care-quality accreditation would require separate standards and oversight. None of the future phases is represented as delivered functionality.
-
-### PetBook Data & Research (conditional strategic opportunity)
-
-The longer-term network could support voluntary, purpose-specific collection of pet care demonstrations using camera-equipped glasses or other approved equipment. Participating providers could receive discounted or free software under a separate agreement. Ordinary subscriptions do not require recording, and workers must be free to decline or withdraw without penalty.
-
-Potential uses include research into animal behaviour and welfare, pet product studies, AI and robotics datasets, and approved educational or promotional content. PetBook would license rights-cleared data or content to third parties rather than assume it must train robots itself. Research licensing and public media require distinct permissions; operational records are not automatically available for resale.
-
-Collection economics would need to account for foregone subscription revenue, equipment, storage, processing and compliance costs. Validate buyer demand, usable yield, licensing rights, consent, workplace surveillance and privacy requirements, animal welfare, security and unit economics in a separately funded pilot with specialist advice.
-
-No collection programme, dataset, buyer or research partnership currently exists.
-
-### Funding approach
-
-Lean founder-funded validation is the preferred starting point; equity-funded growth is an alternative subject to paid demand and viable unit economics. No financial projections, funding amounts or valuations are presented. Research and content activities require separate funding and validation.
-
-Proposed strategy: validate operator demand and willingness to pay through interviews and pilot commitments, demonstrate reliability and retention, and scale only when unit economics support it. A strategic acquisition is a possible outcome, not an assumed exit. No actual customers, revenue, funding commitments or buyer interest are claimed. Market estimates remain supplied and unverified; competitor descriptions use linked public vendor sources with historical estimates identified separately.
+The [Business Case](https://sanadzadeh.github.io/PetBook/business.html) retains competitor pricing, consumer app comparisons and a direct Fur IQ comparison. Existing competitors already provide similar functionality. PetBook aims to offer an alternative based on ease of use, reliability, pricing and support, not a claim of unique features. The next steps are operator interviews, competitor benchmarking, production development and paid pilots.
 
 ## Operational portals: Little Urban Wolves
 
@@ -165,7 +122,7 @@ Current or Due soon vaccination status now requires a valid recorded expiry date
 | `customer.html`, `owner.html` | Responsive operational portals |
 | `mobile.html` | Legacy redirect |
 | `app.html` | Standalone consumer prototype |
-| `business.html` | Commercial strategy and competitive analysis |
+| `business.html` | Product plan and competitor comparisons |
 | `assets/css/` | Launcher, operational and business case styles |
 | `assets/js/` | Operational scripts and shared IndexedDB layer; historical business model script retained but unused |
 | `data/` | Illustrative settings, seed records and email-only demo session flow |
