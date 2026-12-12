@@ -13,10 +13,10 @@ This repository is an interactive prototype, not a production service. Little Ur
 | Launcher | [index.html](https://sanadzadeh.github.io/PetBook/) | Select one of four workspaces |
 | Customer | [customer.html](https://sanadzadeh.github.io/PetBook/customer.html) | Centre-branded bookings, dog profiles, packages and account |
 | Staff | [owner.html](https://sanadzadeh.github.io/PetBook/owner.html) | Little Urban Wolves daily operations and administration |
-| PetBook App | [app.html](https://sanadzadeh.github.io/PetBook/app.html) | Multi-centre consumer experience |
+| PetBook App | [app.html](https://sanadzadeh.github.io/PetBook/app.html) | Connected-provider customer companion app |
 | Business Case | [business.html](https://sanadzadeh.github.io/PetBook/business.html) | Product, competitors and development plan |
 
-The customer and staff portals adapt at 900 CSS pixels, with compact bottom navigation on mobile and wider layouts on desktop. The launcher is responsive. The consumer app uses a mobile-first, narrow layout on all screen sizes. The legacy `mobile.html` redirects to `customer.html`. No installation is required. Full screen controls on the operational portals depend on browser support.
+The customer and staff portals adapt at 900 CSS pixels, with top pill navigation on the customer website and bottom navigation on the mobile staff portal. The launcher is responsive. The consumer app uses a mobile-first, narrow layout on all screen sizes. The legacy `mobile.html` redirects to `customer.html`. No installation is required. Full screen controls on the operational portals depend on browser support.
 
 ## Run locally
 
@@ -30,29 +30,31 @@ Open http://localhost:8000/ and select a workspace. For customer/staff workflow 
 
 ## Consumer app
 
-The standalone `app.html` contains its own HTML, CSS and JavaScript. It demonstrates a single consumer account across four illustrative daycare centres: Little Urban Wolves, Harbour Paws Daycare, The Dog Yard and Fern & Fetch.
+The standalone `app.html` contains its own HTML, CSS and JavaScript. It demonstrates a single consumer account across two initially connected illustrative daycare centres: Little Urban Wolves and Harbour Paws Daycare. Existing sample booking and message relationships from earlier versions are retained.
 
-- Home: swipe between saved providers, view upcoming bookings, package balances and updates.
-- Explore: search by name or suburb, filter providers, save favourites and inspect centre details.
+- Home: swipe between connected providers, view upcoming bookings, package balances and updates.
+- Daycares: view connected providers and their details. No public directory, search for new businesses or favourites. In production, businesses would invite customers; the demo uses illustrative connections.
 - Bookings: choose a dog, session and weekday date, review payment options, confirm or request an assessment, and cancel visits.
 - Messages: separate centre conversations and simulated notifications.
 - Account: edit the profile, manage dog details and vaccination expiry, inspect provider-specific credits and reset sample data.
 
 The app starts with Emma Patel and Archie as sample records. Each centre retains its own approval and package balance. Booking using a full-day package deducts a credit, and cancellation restores it in the simulation. Unapproved dogs require a centre-specific assessment.
 
-**Data boundary:** The app uses its own localStorage key (`petbook-consumer-demo-v1`), separate from the operational IndexedDB. It does not synchronise bookings, capacity, approvals, messages or payments with the customer or staff portals. Availability, distances and provider details are illustrative. No real booking, assessment, payment or message is transmitted.
+**Data boundary:** The app uses its own localStorage key (`petbook-consumer-demo-v1`), separate from the operational IndexedDB. It does not synchronise bookings, capacity, approvals, messages or payments with the customer or staff portals. Availability and provider details are illustrative. No real booking, assessment, payment or message is transmitted.
 
 ## Business case
 
 PetBook is business management software for pet care businesses, with a free customer app. It takes inspiration from Fur IQ, PropertyMe and HotDoc. The initial focus is dog daycare.
 
-Businesses would manage bookings, availability, staff access, pet and customer records, care records, payments and reporting. Customers could book and communicate through the app or a link on the provider's website. Both interfaces would use a common secure backend in production. The current prototypes do not provide that shared production backend or live payment processing.
+Businesses would manage bookings, availability, staff access, pet and customer records, care records, payments and reporting. Businesses invite their existing customers to use the companion app. Customers can manage their connected providers and book through the app or a link on the provider's website. Public business discovery is outside the initial scope. Both interfaces would use a common secure backend in production. The current prototypes do not provide that shared production backend or live payment processing.
 
 The proposed model is a monthly business subscription without PetBook booking commissions; payment gateway fees may apply. Pricing and willingness to pay remain untested.
 
 The [Business Case](https://sanadzadeh.github.io/PetBook/business.html) retains competitor pricing, consumer app comparisons and a direct Fur IQ comparison. Existing competitors already provide similar functionality. PetBook aims to offer an alternative based on ease of use, reliability, pricing and support, not a claim of unique features. The next steps are operator interviews, competitor benchmarking, production development and paid pilots.
 
 ## Operational portals: Little Urban Wolves
+
+The sample customer website uses a compact top navigation with Home, Book, My dogs and Account, plus login and a full screen icon where supported. Homepage service descriptions are based on the actual [Little Urban Wolves website](https://littleurbanwolves.com.au/our-services/); the existing illustrative GIF is displayed without cropping. This is an independent demonstration, not the business's official website.
 
 ## Test accounts
 

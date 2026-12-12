@@ -5,19 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#faf9f5">
 <title>Little Urban Wolves | Customer</title>
-<link rel="stylesheet" href="assets/css/customer.css">
-<link rel="stylesheet" href="assets/css/mobile.css">
+<link rel="stylesheet" href="assets/css/customer.css?v=9">
+<link rel="stylesheet" href="assets/css/mobile.css?v=9">
 <link rel="icon" type="image/svg+xml" href="assets/paw.svg"></head>
 <body class="mobile-app">
-<header class="mobile-header"><button class="brand" data-go="home">little urban wolves<span>Dog daycare &amp; care</span></button><nav class="toplinks" aria-label="Account"><button class="desktop-nav" data-mobile-tab="home" data-go="home">Home</button><button class="desktop-nav" data-mobile-tab="booking" data-go="mobile-booking">Book daycare</button><button class="desktop-nav" data-go="services">Services</button><button class="desktop-nav" data-mobile-tab="dogs" data-go="mobile-dogs">My dogs</button><button class="desktop-nav" data-mobile-tab="account" data-go="account">My account</button><a class="switch-role" href="owner.html" aria-label="Open staff workspace">Staff</a><a class="switch-role" href="business.html" aria-label="Open business case workspace">Business Case</a><button id="mobile-fullscreen" type="button" hidden>Full screen</button></nav></header>
+<header class="mobile-header"><button class="brand" data-go="home">little urban wolves<span>Dog daycare &amp; care</span></button><nav class="toplinks" aria-label="Account"><button id="mobile-fullscreen" class="fullscreen-icon" type="button" aria-label="Enter full screen" title="Enter full screen" hidden><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></button></nav><nav class="mobile-tabs" aria-label="Main navigation"><button data-mobile-tab="home" data-go="home" aria-current="page">Home</button><button data-mobile-tab="booking" data-go="mobile-booking">Book</button><button data-mobile-tab="dogs" data-go="mobile-dogs">My dogs</button><button data-mobile-tab="account" data-go="account">Account</button></nav></header>
 <main id="app" aria-label="Customer portal"></main>
-<footer><span>Homebush, Sydney · Monday–Friday, 7am–6.30pm</span></footer>
-<nav class="mobile-tabs" aria-label="Main navigation">
-<button data-mobile-tab="home" data-go="home" aria-current="page">Home</button>
-<button data-mobile-tab="booking" data-go="mobile-booking">Book</button>
-<button data-mobile-tab="dogs" data-go="mobile-dogs">My dogs</button>
-<button data-mobile-tab="account" data-go="account">Account</button>
-</nav>
-<script src="data/settings.js"></script><script src="data/seed.js"></script><script src="assets/js/database.js?v=8"></script><script src="data/auth.js"></script><script src="assets/js/customer.js"></script><script src="assets/js/mobile.js"></script>
+<footer><span>Homebush, Sydney · Monday–Friday, 7am–6.30pm</span><span class="demo-links"><a href="index.html">PetBook workspaces</a> · <a href="owner.html">Staff</a> · <a href="business.html">Business Case</a></span></footer>
+<script src="data/settings.js"></script><script src="data/seed.js"></script><script src="assets/js/database.js?v=8"></script><script src="data/auth.js"></script><script src="assets/js/customer.js?v=9"></script><script src="assets/js/mobile.js?v=9"></script>
 </body>
 </html>
