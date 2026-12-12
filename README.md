@@ -50,11 +50,11 @@ Businesses would manage bookings, availability, staff access, pet and customer r
 
 The proposed model is a monthly business subscription without PetBook booking commissions; payment gateway fees may apply. Pricing and willingness to pay remain untested.
 
-The [Business Case](https://sanadzadeh.github.io/PetBook/business.html) retains competitor pricing, consumer app comparisons and a direct Fur IQ comparison. Existing competitors already provide similar functionality. PetBook aims to offer an alternative based on ease of use, reliability, pricing and support, not a claim of unique features. The next steps are operator interviews, competitor benchmarking, production development and paid pilots.
+The [Business Case](https://sanadzadeh.github.io/PetBook/business.html) retains competitor pricing, consumer app comparisons and a direct Fur IQ comparison. Existing competitors already provide similar functionality. PetBook aims to offer a simpler alternative, with fewer features, dependable core workflows and less administration. Every feature must justify its development, maintenance, testing, support and security costs. Avoid unnecessary data collection and dependencies; no device location, tracking or embedded maps are planned. External directions links suffice. Simplicity reduces potential exposure but does not replace secure engineering. The next steps are operator interviews, competitor benchmarking, production development and paid pilots.
 
 ## Operational portals: Little Urban Wolves
 
-The sample customer website uses a compact top navigation with Home, Book, My dogs and Account, plus login and a full screen icon where supported. Homepage service descriptions are based on the actual [Little Urban Wolves website](https://littleurbanwolves.com.au/our-services/); the existing illustrative GIF is displayed without cropping. This is an independent demonstration, not the business's official website.
+PetBook workspace navigation sits above the separate daycare website header, which contains login and a full screen icon where supported. Homepage service descriptions are based on the actual [Little Urban Wolves website](https://littleurbanwolves.com.au/our-services/); the existing illustrative GIF is displayed without cropping. This is an independent demonstration, not the business's official website.
 
 ## Test accounts
 

@@ -102,3 +102,6 @@
 .demo-links a{color:inherit}
 @media screen and (min-width:900px){.mobile-app .home-services{grid-template-columns:repeat(4,minmax(0,1fr))}.mobile-app .mobile-tabs{flex:1 1 auto;order:0;width:auto}.mobile-app .toplinks{order:1}.mobile-app .hero-split{gap:36px}}
 @media screen and (max-width:899px){.mobile-app .hero-split{display:flex;flex-direction:column;align-items:stretch;gap:14px}.mobile-app .hero-photo{max-height:240px}.mobile-app .mobile-tabs{gap:5px}.mobile-app .mobile-tabs button{flex:1;min-width:0;padding:7px 4px}.mobile-app .hero-split h1{font-size:29px}.mobile-app footer{flex-wrap:wrap}.mobile-app #mobile-dogs-section{scroll-margin-top:150px}}
+
+/* PetBook workspace navigation is separate from the daycare website header. */
+.mobile-app .mobile-header{position:relative;flex-wrap:nowrap;padding:14px clamp(18px,4vw,56px)}.mobile-app .toplinks{order:0;flex:0 0 auto}.mobile-app .hero-photo{width:auto;max-width:100%;height:auto;max-height:min(350px,42vw);object-fit:contain;background:transparent;display:block;margin:0 auto}.home-preview{width:fit-content;max-width:100%;justify-self:center;align-self:center}.home-preview figcaption{text-align:center}@media(max-width:899px){.mobile-app .hero-photo{max-height:min(260px,70vw)}.mobile-app .brand{font-size:20px}.mobile-app .mobile-header{gap:8px}.mobile-app .toplinks #auth-login{padding:7px 10px}}
